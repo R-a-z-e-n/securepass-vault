@@ -1,0 +1,5 @@
+{
+  "name": "SecurePass Vault",
+  "description": "A client-side encrypted password generator and secure vault. Generate strong, unique passwords and store them safely in your browser. Your data is encrypted with your master password and never leaves your device in plaintext.",
+  "requestFramePermissions": []
+}
